@@ -1,0 +1,16 @@
+{
+  "tituloPractica": "Reconocimiento de Imágenes y Extracción de Características",
+  "umbralBrilloColor": 128,
+  "rangosAspecto": {
+    "cuadradoMin": 0.9,
+    "cuadradoMax": 1.1
+  },
+  "nombresColores": [
+    { "nombre": "Rojo", "r": 255, "g": 0, "b": 0 },
+    { "nombre": "Verde", "r": 0, "g": 255, "b": 0 },
+    { "nombre": "Azul", "r": 0, "g": 0, "b": 255 },
+    { "nombre": "Amarillo", "r": 255, "g": 255, "b": 0 },
+    { "nombre": "Blanco", "r": 250, "g": 250, "b": 250 },
+    { "nombre": "Negro", "r": 15, "g": 15, "b": 15 }
+  ]
+}
